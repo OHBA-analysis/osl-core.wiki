@@ -6,4 +6,4 @@ OSL is a set of Matlab tools and scripts for running M/EEG analysis on CTF and E
 
 OSL includes OAT (OSL’s easy Analysis Tool), which can be used to analyse a multi-subject MEG study in source or sensor space.
 
-Download OSL
+[Download OSL](https://github.com/OHBA-analysis/osl-core/wiki/Download)
