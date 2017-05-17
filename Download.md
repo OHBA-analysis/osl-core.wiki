@@ -42,7 +42,8 @@ To check if there are any compatibility issues, add the `osl-core` folder to you
 
 ### Github Repository
 
-The code for osl-core and owl-external is maintained via Github. See: 
-[https://github.com/OHBA-analysis/osl-core](https://github.com/OHBA-analysis/osl-core)
+The code for osl-core and osl-external is maintained via Github: 
+
+- [https://github.com/OHBA-analysis/osl-core](https://github.com/OHBA-analysis/osl-core)
 and
-[https://github.com/OHBA-analysis/osl-external](https://github.com/OHBA-analysis/osl-external)
+- [https://github.com/OHBA-analysis/osl-external](https://github.com/OHBA-analysis/osl-external)
