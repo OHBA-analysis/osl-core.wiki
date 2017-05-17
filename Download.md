@@ -40,4 +40,9 @@ To check if there are any compatibility issues, add the `osl-core` folder to you
 - OSL includes its own version of SPM12 because we have made some changes to functions within SPM. Some functions in OSL may not work correctly if you use an unsupported version of SPM.
 - For some additional troubleshooting information, see `osl/osl-core/README.md`
 
+### Github Repository
 
+The code for osl-core and owl-external is maintained via Github. See: 
+[https://github.com/OHBA-analysis/osl-core](https://github.com/OHBA-analysis/osl-core)
+and
+[https://github.com/OHBA-analysis/osl-external](https://github.com/OHBA-analysis/osl-external)
